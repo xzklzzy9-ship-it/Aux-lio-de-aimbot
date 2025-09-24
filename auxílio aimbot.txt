@@ -1,0 +1,21 @@
+(dpi = 960)
+(Y = 520)
+(Aimbot = 100% Head)
+(No Recoil = weapon)
+
+
+aimbot = ("TXT_INGAME_HEAD") = 99;
+
+if pre_fire = 0x68F
+    Sensivity = Sensivity.Geral;
+    while assist = GameObject_Body
+        Sensivity = 00000200;
+        assist = ("TXT_INGAME_BODY") = false and assist = ("TXT_INGAME_HEAD");
+
+if player = weapon = true;
+    Grudar = player.Target.Head;
+    while Target = ("TXT_INGAME_HEAD")
+        Target = set_aim = 100;
+        fov = 30;
+        GameObject_Ball = ("TXT_INGAME_HEAD");
+        0x68F = set_aim = ("TXT_INGAME_HEAD");
